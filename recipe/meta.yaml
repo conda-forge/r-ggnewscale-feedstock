@@ -3,7 +3,7 @@
 
 package:
   name: r-ggnewscale
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: d765754060ea00a07c0fe9bb3e82e1f8b6acd18e2cbef084218c720a916358c8
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
